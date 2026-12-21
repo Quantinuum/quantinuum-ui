@@ -50,7 +50,6 @@
   },
   "homepage": "https://github.com/Quantinuum/quantinuum-ui#readme",
   "devDependencies": {
-    "@chromatic-com/storybook": "^5.2.1",
     "@eslint/compat": "^2.1.0",
     "@rollup/plugin-commonjs": "^22.0.2",
     "@rollup/plugin-node-resolve": "^13.3.0",
