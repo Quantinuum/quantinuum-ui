@@ -104,7 +104,7 @@
     "tailwind-merge": "^2.6.1"
   },
   "peerDependencies": {
-    "@hookform/resolvers": "^3.9.0",
+    "@hookform/resolvers": "^7.0.12",
     "@tailwindcss/typography": "^0.5.20",
     "@tanstack/react-table": "^8.11.0",
     "lucide-react": "^0.468.0",
