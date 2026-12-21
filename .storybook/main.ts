@@ -7,7 +7,6 @@ const config = {
   addons: [
     "@storybook/addon-links",
     "@storybook/addon-onboarding",
-    "@chromatic-com/storybook",
     "@storybook/addon-docs"
   ],
 
